@@ -105,7 +105,7 @@ vm.swappiness=1
 ```
 **Note:** you must run the command “/sbin/sysctl -p” as root/sudo (or reboot) to apply the changes.
 
-## 5. Network Stack:
+## 5. Network Stack
 Please make sure do  the network changes in the below configuration file.
 ```console
 #vim /etc/sysctl.conf
@@ -120,7 +120,7 @@ After making the changes please save it and run the command from root user:
 ```sh
 # /sbin/sysctl -p
 ```
-## 6.Security Enhanced Linux:
+## 6.Security Enhanced Linux
 ```console
 #vim /etc/sysconfig/selinux
 ```
