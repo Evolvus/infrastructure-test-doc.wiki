@@ -140,7 +140,7 @@ gpgcheck=1
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
-Step 2: Install Mongodb packages:
+Step 2: Install MongoDB Packages:
 ```console
 #sudo yum install -y mongodb-org  (Install latest)
 ```
@@ -160,13 +160,13 @@ After installation please check with below commands:
 ```console
 #vim /etc/sysconfig/selinux
 ```
-### SELINUX=disabled
+SELINUX=disabled
 
 Change value 'enforcing' to 'disabled',then save and reboot the server.
 
-## Step 4: Configure firewalld:
+## Step 4: Configure Firewalld:
 
-In this step, we already disabled SELinux.For security reasons, we will now enable firewalld on all nodes and open only the ports that are used by MongoDB and SSH.
+In this step, we already disabled SELinux. For security reasons, we will now enable firewalld on all nodes and open only the ports that are used by MongoDB and SSH.
 ```console
 #yum -y install firewalld
 ```
@@ -209,7 +209,7 @@ security:
 #mongo -u admin -p --authenticationDatabase admin
 ```
 
-## Step 8: Creating the cluster:
+## Step 8: Creating the Cluster:
 
 1.First step is to tell mongodb the name of the replica set and stop the services.and then update the replication section of the config file with below command:
 ```console
