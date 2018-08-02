@@ -87,7 +87,7 @@ Recommended values for MongoDB:
 * -m (memory size): unlimited [1] [2]
 * -u (processes/threads): 64000
 
-## 3. Virtual Memory:
+## 3. Virtual Memory
   Make the changes in sysctl configuration file for Virtual memory.
 ```console
 #vim /etc/sysctl.conf
@@ -96,7 +96,7 @@ vm.dirty_ratio=15
 vm.dirty_background_ratio=5
 ```
 
-## 4. Swapping Memory:
+## 4. Swapping Memory
    Below configuration file with valid parameter values.
 ```console
 #vim /etc/sysctl.conf
@@ -126,7 +126,7 @@ After making the changes please save it and run the command from root user:
 ```
 SELINUX=disabled
 # Installation & Configuration
-## Step 1: Configure the package management system (yum):
+## Step 1: Configure the package management system (yum)
 
 Create a /etc/yum.repos.d/mongodb-org-3.6.repo file using the  below repository file.
 Open file with vim editor and paste into the file as shown below:
@@ -140,7 +140,7 @@ gpgcheck=1
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
-Step 2: Install MongoDB Packages:
+Step 2: Install MongoDB Packages
 ```console
 #sudo yum install -y mongodb-org  (Install latest)
 ```
@@ -156,7 +156,7 @@ After installation please check with below commands:
 #sudo service mongod restart (Restart the services)
 #sudo service mongod status (To check the status)
 ```
-## Step 3: Next, We will disable SELinux by editing the configuration file with vim:
+## Step 3: Next, We will disable SELinux by editing the configuration file with vim
 ```console
 #vim /etc/sysconfig/selinux
 ```
@@ -164,7 +164,7 @@ SELINUX=disabled
 
 Change value 'enforcing' to 'disabled',then save and reboot the server.
 
-## Step 4: Configure Firewalld:
+## Step 4: Configure Firewalld
 
 In this step, we already disabled SELinux. For security reasons, we will now enable firewalld on all nodes and open only the ports that are used by MongoDB and SSH.
 ```console
@@ -185,7 +185,7 @@ Reload the firewall to apply the changes
 #firewall-cmd --reload
 ```
 
-## Step 5: Configure MongoDB Replica Set:
+## Step 5: Configure MongoDB Replica Set
 
 Edit the MongoDB configuration file to enable authentication and change the security setting then save and quit.
 ```console
@@ -194,7 +194,7 @@ Edit the MongoDB configuration file to enable authentication and change the secu
 security:
   authorization: enabled
 
-## Step 6: Connect to MongoDB Shell and  create a admin user for use in the database:
+## Step 6: Connect to MongoDB Shell and  create a admin user for use in the database
 ```console
 #sudo service mongod start
 
@@ -209,7 +209,7 @@ security:
 #mongo -u admin -p --authenticationDatabase admin
 ```
 
-## Step 8: Creating the Cluster:
+## Step 8: Creating the Cluster
 
 1.First step is to tell mongodb the name of the replica set and stop the services.and then update the replication section of the config file with below command:
 ```console
@@ -272,7 +272,7 @@ security:
 ## Output:
 ![Picture6](https://storage.googleapis.com/slt12/Picture6.png)
 
-## Step 10: Test the Replication:
+## Step 10: Test the Replication
 
 In this example,taking as node1 as primary and node2,node3 as secondary nodes.
 
