@@ -13,7 +13,7 @@ Before installation we need to make changes in OS level.
 ### Step 5. Network Stack
 ### Step 6. Security Enhanced Linux
 
-## 1. Transparent Huge Pages:
+## 1. Transparent Huge Pages
 Disable THP by saving the following file to /etc/init.d/disable-transparent-hugepages.
 Transparent Huge Pages (THP) is a Linux memory management system that reduces the overhead of Translation Lookaside Buffer (TLB) lookups on machines with large amounts of memory by using larger memory pages.
 ```console
@@ -70,7 +70,7 @@ Copy and paste it in the above path “**/etc/init.d/disable-transparent-hugepag
 ```
 **Note**: Repeat on each node with above steps and reboot to enable the changes.
 
-## 2. Linux Ulimit:
+## 2. Linux Ulimit
 The value of ulimit is one of the mechanisms used by Unix OSs such as Linux to prevent a single user from using too many system resources, such as files, threads, network connections, etc.
 ```console
 #vim /etc/security/limits.conf
