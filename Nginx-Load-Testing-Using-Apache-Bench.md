@@ -14,8 +14,9 @@ References:
 1. Install Nginx in server.
 
 2. Install Apache bench By following steps.
-       * Open terminal (ctrl+Alt+t) as a root user.
-       * Run the "apt-get install apache2-utils" on terminal
+
+        * Open terminal (ctrl+Alt+t) as a root user.
+        * Run the "apt-get install apache2-utils" on terminal
          [Installation guide](https://www.sotechdesign.com.au/how-to-install-just-ab-apachebench-on-debian-or-ubuntu/)
 
 3. Start the server.
