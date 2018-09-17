@@ -75,3 +75,25 @@ vim /etc/nginx/nginx.conf
 ```console
 # cat /etc/nginx/nginx.conf(check and verify the change done)
 ```
+
+Server to Server Load Test
+
+1. We required two servers, one server where Nginx present and other server to run the test.
+
+2. Run the Nginx server.
+
+3. Login in other server.
+      open the terminal (ctrl+Alt+t) and follow the path where key file is present and login as **"ssh"** using command 
+```console
+"i.p server -i ./KeyFileName"
+```
+ Eg: ssh ec2-user@52.66.110.170 -i ./Load-Testing-2.pem
+
+4. verify it to ping one server to other server by using command
+```console
+"ping ip of other server"
+```
+5. Run the command for start the test
+```console
+ ab -kc 1000 -n 1000000 url
+```
