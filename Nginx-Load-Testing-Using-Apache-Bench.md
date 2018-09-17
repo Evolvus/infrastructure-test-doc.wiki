@@ -98,3 +98,15 @@ Server to Server Load Test
 ```console
  ab -kc 1000 -n 1000000 url
 ```
+
+### Test Observations
+
+The Behavoius of NGINX is good between 1 to 2 CPU and after that is normal.
+In effect , if we increase the CUP after 4 CPU the number of request per second and Transfer rate same in the cloud environment.
+We have conducted the night run for more than 8 hours and CPU Utilisation and Memory is within the normal limit.
+
+![Picture1](https://storage.googleapis.com/nginx-evolvus/Picture1.png)
+![Picture1](https://storage.googleapis.com/nginx-evolvus/Picture1.png)
+![Picture1](https://storage.googleapis.com/nginx-evolvus/Picture1.png)
+![Picture1](https://storage.googleapis.com/nginx-evolvus/Picture1.png)
+![Picture1](https://storage.googleapis.com/nginx-evolvus/Picture1.png)
