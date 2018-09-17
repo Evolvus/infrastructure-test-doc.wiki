@@ -47,3 +47,31 @@ References:
 
         tmp-- folderName
 ```
+
+### Nginx Configuration
+
+1. Open the terminal (ctrl+Alt+t) and follow the path where key file is present and login as "ssh"  
+   using command 
+```console
+"i.p server -i ./KeyFileName"
+```
+Eg: ssh ec2-user@52.66.110.170 -i ./Load-Testing-1.pem
+
+2. Run the command and choose edit option and use "i" or " insert"
+```console
+vim /etc/nginx/nginx.conf
+```   
+3. Once changes done , then use **"Esc"** for come out from the insert than user **":wq!"** and enter.
+
+4. Stop Nginx server.
+```console
+#service nginx stop
+```
+5. Start Nginx server.
+```console
+#service nginx start
+```
+6. Run the command to verify the necessary change.  
+```console
+# cat /etc/nginx/nginx.conf(check and verify the change done)
+```
